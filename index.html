@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jagadish Butukuri · Senior Data Engineer · AI Engineer</title>
-  <meta name="description" content="Senior data engineer and AI engineer in St. Louis. Data platforms at enterprise scale, and the RAG, agent and MCP systems on top of them. Five live systems, with their numbers shown as they are right now.">
+  <meta name="description" content="Senior data engineer and AI engineer. Data platforms at enterprise scale, and the RAG, agent and MCP systems on top of them. Five live systems, with their numbers shown as they are right now.">
   <link rel="canonical" href="https://jagadish-butukuri.vercel.app/">
   <meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
@@ -41,7 +41,6 @@
     "url": "https://jagadish-butukuri.vercel.app/",
     "image": "https://jagadish-butukuri.vercel.app/img/jagadish-og.jpg",
     "email": "mailto:jagadishbutukuri11@gmail.com",
-    "address": { "@type": "PostalAddress", "addressLocality": "St. Louis", "addressRegion": "MO", "addressCountry": "US" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Saint Louis University" },
     "worksFor": { "@type": "Organization", "name": "Cargill" },
     "sameAs": ["https://www.linkedin.com/in/jagadish33/", "https://github.com/Myselfgitcone"],
@@ -400,7 +399,7 @@
           <a class="btn" href="https://www.linkedin.com/in/jagadish33/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="https://github.com/Myselfgitcone" target="_blank" rel="noopener">GitHub</a>
         </div>
-        <ul class="certs"><li>Authorized to work in the US</li><li>St. Louis · remote, hybrid or on-site anywhere in the US</li></ul>
+        <ul class="certs"><li>Authorized to work in the US</li><li>Remote, hybrid or on-site anywhere in the US</li></ul>
       </div>
       <aside class="board" aria-label="Live status of the projects">
         <h2><span>Running right now</span><span id="board-clock"></span></h2>
@@ -633,18 +632,20 @@
       <div class="timeline reveal stagger">
         <div class="job">
           <span class="when">Sep 2024 – now</span>
-          <h3>Senior Data Engineer <span>· Cargill, Minneapolis · remote from St. Louis</span></h3>
-          <p class="scope">Owns Cargill's cloud-native data and AI platform on AWS and Databricks for supply-chain, procurement, commodity and logistics data.</p>
+          <h3>Senior Data Engineer <span>· Cargill, Minneapolis · remote</span></h3>
+          <p class="scope">Owns Cargill's data and AI platform on AWS and Databricks for supply-chain, procurement, commodity, logistics and R&amp;D data.</p>
           <ul>
-            <li>Built an ELT platform ingesting <b>terabytes of data daily</b>, and replaced scheduled batch jobs with near-real-time delivery using Spark Structured Streaming and Kafka.</li>
-            <li>Shipped <b>production RAG</b> on LangChain, OpenAI and Pinecone that cut manual document classification, plus <b>MCP servers</b> that let AI apps query governed Delta Lake data securely.</li>
-            <li>Optimized PySpark and Databricks workloads for <b>$100K+ a year</b> in savings, moved orchestration from Airflow to Dagster, and rolled out dbt Mesh for governed self-service data products.</li>
+            <li>Built the ELT platform that ingests <b>terabytes a day</b> from a dozen source systems with Delta Lake schema contracts; stale-data incidents fell <b>40%</b>. Replaced 2-hour batch loads with Spark Structured Streaming on Kafka Connect.</li>
+            <li>Built <b>Omniscience</b>, production RAG search over R&amp;D documents from SharePoint and OpenText across four business units: OCR-backed extraction at <b>99%</b>, hybrid dense + sparse search in Pinecone, and incremental runs on SageMaker that went from <b>8 hours to 30 minutes</b> at 70% lower cost.</li>
+            <li>Built <b>MCP servers</b> that give internal LLM apps and agents scoped, read-only tools over the platform's governed Delta Lake data, with every query checked against Unity Catalog and Lake Formation permissions.</li>
+            <li>Moved orchestration from Airflow to Dagster with Datadog alerting, and built <b>AI agents and MCP servers</b> in Python that pull logs and metrics for incident triage; failed runs now get resolved in <b>under an hour</b>.</li>
+            <li>Saved <b>$100K+ a year</b> in Databricks spend, rolled out dbt Mesh across three domains (ad-hoc requests down 45%), and raised procurement match rate 28% with entity resolution.</li>
           </ul>
         </div>
         <div class="job edu">
           <span class="when">Aug 2022 – May 2024</span>
           <h3>M.S. Information Systems <span>· Saint Louis University</span></h3>
-          <p class="scope">Full-time study. Earned AWS Certified AI Practitioner and AWS Certified Cloud Practitioner along the way.</p>
+          <p class="scope">Full-time study.</p>
         </div>
         <div class="job">
           <span class="when">Jan 2021 – Jul 2022</span>
@@ -674,7 +675,7 @@
       <div class="skills reveal stagger">
         <div class="blue"><h3>Data platforms</h3><ul class="chips"><li>Databricks</li><li>Apache Spark</li><li>Structured Streaming</li><li>Delta Lake</li><li>Apache Iceberg</li><li>Snowflake</li><li>Python</li><li>SQL</li><li>PySpark</li></ul></div>
         <div class="coral"><h3>Streaming and CDC</h3><ul class="chips"><li>Kafka</li><li>Kafka Connect</li><li>Confluent Schema Registry</li><li>Debezium</li></ul></div>
-        <div class="violet"><h3>LLM engineering</h3><ul class="chips"><li>RAG with citations</li><li>Agents and tool use</li><li>MCP servers</li><li>Anthropic API</li><li>OpenAI API</li><li>LangChain</li><li>LangGraph</li><li>LangSmith evals</li><li>LLM-as-judge</li><li>Structured outputs</li><li>Prompt caching</li><li>Guardrails</li><li>Pinecone</li><li>Embeddings (bge, ONNX)</li></ul></div>
+        <div class="violet"><h3>LLM engineering</h3><ul class="chips"><li>RAG with citations</li><li>Agents and tool use</li><li>MCP servers</li><li>Anthropic API</li><li>OpenAI API</li><li>LangChain</li><li>LangGraph</li><li>LangSmith evals</li><li>LLM-as-judge</li><li>Structured outputs</li><li>Prompt caching</li><li>Guardrails</li><li>Pinecone</li><li>Hybrid search (dense + sparse)</li><li>Embeddings (OpenAI, bge, ONNX)</li><li>Document parsing and OCR</li></ul></div>
         <div class="gold"><h3>Modeling and data quality</h3><ul class="chips"><li>dbt (incl. Mesh)</li><li>Dimensional modeling</li><li>Data Vault 2.0</li><li>Data contracts</li><li>Great Expectations</li><li>Monte Carlo</li></ul></div>
         <div class="violet"><h3>ML and MLOps</h3><ul class="chips"><li>scikit-learn</li><li>MLflow</li><li>Champion/challenger</li><li>SageMaker</li><li>Feast</li><li>Time-based validation</li></ul></div>
         <div><h3>Cloud and infrastructure</h3><ul class="chips"><li>AWS S3</li><li>Lambda</li><li>Glue</li><li>Redshift</li><li>Step Functions</li><li>IAM</li><li>Azure Data Factory</li><li>Synapse</li><li>Event Hubs</li><li>Terraform</li><li>Airflow</li><li>Dagster</li></ul></div>
@@ -685,7 +686,7 @@
 
     <section class="contact reveal" id="contact">
       <h2>Need a data platform that holds up, or an AI system you can trust? Let's talk.</h2>
-      <p>Email is quickest; I reply within a day. Based in St. Louis, open to remote, hybrid or on-site anywhere in the US. Authorized to work in the US.</p>
+      <p>Email is quickest; I reply within a day. Open to remote, hybrid or on-site roles anywhere in the US. Authorized to work in the US.</p>
       <div class="actions">
         <button class="btn" type="button" id="copy-email" data-email="jagadishbutukuri11@gmail.com" aria-label="Copy my email address">Email <svg class="cp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button>
         <a class="btn ghost" href="https://www.linkedin.com/in/jagadish33/" target="_blank" rel="noopener">LinkedIn</a>
