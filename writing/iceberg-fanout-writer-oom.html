@@ -110,7 +110,7 @@
       <p class="dek">9,049 rows blew a 1 GB Spark heap and put the stream in a crash loop. The rows were not the problem. The 2,500 open Parquet files behind them were.</p>
 
       <h2>The setup</h2>
-      <p><a href="https://github.com/Myselfgitcone/grainflow" target="_blank" rel="noopener">Grainflow</a> streams CBOT grain futures, NWS weather and USDA crop ratings from Kafka into Apache Iceberg bronze tables with Spark Structured Streaming. One job, one <code>foreachBatch</code> per contract. Every table is partitioned by day: for price bars, <code>partition: { field: bar_start, transform: day }</code> in the contract YAML, which generates the Iceberg DDL.</p>
+      <p><a href="https://github.com/jagadishbuser/grainflow" target="_blank" rel="noopener">Grainflow</a> streams CBOT grain futures, NWS weather and USDA crop ratings from Kafka into Apache Iceberg bronze tables with Spark Structured Streaming. One job, one <code>foreachBatch</code> per contract. Every table is partitioned by day: for price bars, <code>partition: { field: bar_start, transform: day }</code> in the contract YAML, which generates the Iceberg DDL.</p>
       <p>The whole stack runs on a laptop under docker compose. Spark is <code>local[2]</code> with the default 1 GB driver. In local mode the executors live inside the driver JVM, so "driver memory" is all the memory the job has.</p>
       <p>Live, this is easy. A 30-second micro-batch holds a few minutes of 1-minute bars, all from today. One partition, one file, done.</p>
 
@@ -176,7 +176,7 @@
         <tr><td>Any streaming Iceberg write</td><td>Know which writer you are on. Fanout is the default and it is correct, right up until the partition count per batch grows.</td></tr>
       </table>
 
-      <p>The commit is <a href="https://github.com/Myselfgitcone/grainflow/commit/a40db3c55ece49857df3c287488a51f0e3201735" target="_blank" rel="noopener">a40db3c</a>: 28 lines, one of which is the fix.</p>
+      <p>The commit is <a href="https://github.com/jagadishbuser/grainflow/commit/a40db3c55ece49857df3c287488a51f0e3201735" target="_blank" rel="noopener">a40db3c</a>: 28 lines, one of which is the fix.</p>
     </article>
 
     <div class="foot">
