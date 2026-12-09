@@ -3,14 +3,14 @@
 // be reached the board says so; nothing on the page depends on it.
 
 const FEEDS = {
-  orderline: "https://myselfgitcone.github.io/orderline/data/site.json",
+  orderline: "https://jagadishbuser.github.io/orderline/data/site.json",
   grainflow: "https://grainflow-mauve.vercel.app/data/lake/manifest.json",
   grainflowSummary: "https://grainflow-mauve.vercel.app/data/summary.json",
   grainflowWeekly: "https://grainflow-mauve.vercel.app/data/weekly.json",
-  footnote: "https://myselfgitcone.github.io/footnote/status.json",
+  footnote: "https://jagadishbuser.github.io/footnote/status.json",
   silo: "https://silo-production-9efb.up.railway.app/api/health",
-  clinical: "https://myselfgitcone.github.io/clinical-event-stream/data/summary.json",
-  clinicalWeekly: "https://myselfgitcone.github.io/clinical-event-stream/data/weekly.json",
+  clinical: "https://jagadishbuser.github.io/clinical-event-stream/data/summary.json",
+  clinicalWeekly: "https://jagadishbuser.github.io/clinical-event-stream/data/weekly.json",
 };
 
 const $ = (id) => document.getElementById(id);
