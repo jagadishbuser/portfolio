@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jagadish Butukuri · Senior Data Engineer · AI Engineer</title>
-  <meta name="description" content="Senior data engineer and AI engineer. Data platforms at enterprise scale, and the RAG, agent and MCP systems on top of them. Five live systems, with their numbers shown as they are right now.">
+  <meta name="description" content="Senior data engineer and AI engineer. Data platforms at enterprise scale, and the RAG, agent and MCP systems on top of them. Six live systems, with their numbers shown as they are right now.">
   <link rel="canonical" href="https://jagadish-butukuri.vercel.app/">
   <meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
@@ -12,14 +12,14 @@
   <meta property="og:url" content="https://jagadish-butukuri.vercel.app/">
   <meta property="og:site_name" content="Jagadish Butukuri">
   <meta property="og:title" content="Jagadish Butukuri · Senior Data Engineer · AI Engineer">
-  <meta property="og:description" content="Data platforms at enterprise scale, and the AI on top of them. Five live systems you can open, showing their numbers as they are right now.">
+  <meta property="og:description" content="Data platforms at enterprise scale, and the AI on top of them. Six live systems you can open, showing their numbers as they are right now.">
   <meta property="og:image" content="https://jagadish-butukuri.vercel.app/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Jagadish Butukuri: data platforms that run at scale, and the AI on top of them. Five live projects.">
+  <meta property="og:image:alt" content="Jagadish Butukuri: data platforms that run at scale, and the AI on top of them. Six live projects.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Jagadish Butukuri · Senior Data Engineer · AI Engineer">
-  <meta name="twitter:description" content="Data platforms at enterprise scale, and the AI on top of them. Five live systems you can open.">
+  <meta name="twitter:description" content="Data platforms at enterprise scale, and the AI on top of them. Six live systems you can open.">
   <meta name="twitter:image" content="https://jagadish-butukuri.vercel.app/og.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -58,6 +58,7 @@
       --gold: #e39a0c; --gold-soft: #fff6df; --gold-ink: #9a6400;
       --violet: #7c3aed; --violet-soft: #f4eeff; --violet-ink: #5f28bf;
       --teal: #0f8f82; --teal-soft: #e6f6f3; --teal-ink: #0b6b61;
+      --rose: #e11d48; --rose-soft: #fff0f3; --rose-ink: #be123c;
       --sans: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
       --mono: "Fragment Mono", ui-monospace, Menlo, monospace;
       --w: 1240px; --gutter: clamp(20px, 4vw, 48px); --r: 20px;
@@ -75,6 +76,7 @@
       --gold: #f4b63b; --gold-soft: rgba(244,182,59,.13); --gold-ink: #ffd98a;
       --violet: #a07cff; --violet-soft: rgba(160,124,255,.14); --violet-ink: #d2c0ff;
       --teal: #2dd4bf; --teal-soft: rgba(45,212,191,.13); --teal-ink: #9ff0e4;
+      --rose: #fb7185; --rose-soft: rgba(251,113,133,.13); --rose-ink: #fecdd3;
       --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -12px rgba(0,0,0,.6);
       --nav-bg: rgba(13,18,32,.78); --star-bg: rgba(21,28,46,.75); --chip-border: rgba(255,255,255,.06);
       --glow-opacity: .32; --shot-border: rgba(255,255,255,.12); --edge-opacity: .16; --dots: rgba(255,255,255,.07);
@@ -88,6 +90,7 @@
       --gold: #f4b63b; --gold-soft: rgba(244,182,59,.13); --gold-ink: #ffd98a;
       --violet: #a07cff; --violet-soft: rgba(160,124,255,.14); --violet-ink: #d2c0ff;
       --teal: #2dd4bf; --teal-soft: rgba(45,212,191,.13); --teal-ink: #9ff0e4;
+      --rose: #fb7185; --rose-soft: rgba(251,113,133,.13); --rose-ink: #fecdd3;
       --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -12px rgba(0,0,0,.6);
       --nav-bg: rgba(13,18,32,.78); --star-bg: rgba(21,28,46,.75); --chip-border: rgba(255,255,255,.06);
       --glow-opacity: .32; --shot-border: rgba(255,255,255,.12); --edge-opacity: .16; --dots: rgba(255,255,255,.07);
@@ -179,7 +182,7 @@
     .board h2 { margin: 0 0 12px; font: 500 12px/1 var(--mono); color: var(--board-dim); display: flex; justify-content: space-between; gap: 12px; letter-spacing: 0; }
     .board ol { list-style: none; margin: 0; padding: 0; }
     .board li { display: grid; grid-template-columns: 14px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--board-rule); opacity: 0; transform: translateY(4px); animation: boot .5s ease-out forwards; }
-    .board li:nth-child(2) { animation-delay: .12s; } .board li:nth-child(3) { animation-delay: .24s; } .board li:nth-child(4) { animation-delay: .36s; } .board li:nth-child(5) { animation-delay: .48s; }
+    .board li:nth-child(2) { animation-delay: .12s; } .board li:nth-child(3) { animation-delay: .24s; } .board li:nth-child(4) { animation-delay: .36s; } .board li:nth-child(5) { animation-delay: .48s; } .board li:nth-child(6) { animation-delay: .6s; }
     @keyframes boot { to { opacity: 1; transform: none; } }
     .board .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--board-dim); margin-top: 7px; }
     .board li.on .dot { background: var(--live); animation: pulse 2.4s ease-out infinite; }
@@ -188,7 +191,7 @@
     .board .sys { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     .board .sys a { text-decoration: none; font-weight: 500; }
     .board .sys a:hover { text-decoration: underline; }
-    #b-orderline .sys a { color: #ff9a85; } #b-grainflow .sys a { color: #ffd37a; } #b-footnote .sys a { color: #9db2ff; } #b-silo .sys a { color: #cdb4ff; } #b-clinical .sys a { color: #7fe3d3; }
+    #b-orderline .sys a { color: #ff9a85; } #b-grainflow .sys a { color: #ffd37a; } #b-footnote .sys a { color: #9db2ff; } #b-silo .sys a { color: #cdb4ff; } #b-clinical .sys a { color: #7fe3d3; } #b-triage .sys a { color: #fda4af; }
     .board .when { color: var(--board-dim); }
     .board .line { margin-top: 2px; }
     .board .spark { display: block; width: 100%; height: 28px; margin-top: 8px; opacity: 0; transition: opacity .6s ease; }
@@ -241,6 +244,7 @@
     .project.gold { background: var(--gold-soft); --c: var(--gold); --ci: var(--gold-ink); }
     .project.violet { background: var(--violet-soft); --c: var(--violet); --ci: var(--violet-ink); }
     .project.teal { background: var(--teal-soft); --c: var(--teal); --ci: var(--teal-ink); }
+    .project.rose { background: var(--rose-soft); --c: var(--rose); --ci: var(--rose-ink); }
     .project::after { content: ""; position: absolute; right: -120px; top: -120px; width: 360px; height: 360px; border-radius: 50%; background: var(--c); opacity: .12; filter: blur(40px); pointer-events: none; }
     .p-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: start; position: relative; }
     .p-head h3 { margin: 0 0 6px; font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; color: var(--ci); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -395,7 +399,7 @@
         <div class="me"><img src="img/jagadish.webp" width="640" height="640" alt="Jagadish Butukuri" fetchpriority="high" decoding="async"></div>
         <p class="eyebrow"><i></i>Open to Senior Data Engineer and AI Engineer roles, anywhere in the US</p>
         <h1>Data platforms that run at scale, and the <span class="grad">AI on top of them.</span></h1>
-        <p class="lede">I'm <b>Jagadish Butukuri</b>, a senior data engineer with 5+ years at JPMorgan Chase, Molina Healthcare, and Cargill. I take data pipelines, RAG, and agent systems from prototype to production. Five of my own projects run right now: two data platforms and two AI systems on real public data, and a healthcare pipeline on synthetic patients.</p>
+        <p class="lede">I'm <b>Jagadish Butukuri</b>, a senior data engineer with 5+ years at JPMorgan Chase, Molina Healthcare, and Cargill. I take data pipelines, RAG, and agent systems from prototype to production. Six of my own projects run right now: two data platforms and three AI systems on real public data, and a healthcare pipeline on synthetic patients.</p>
         <div class="actions">
           <a class="btn primary" href="#work">See the live projects</a>
           <a class="btn" href="https://www.linkedin.com/in/jagadish33/" target="_blank" rel="noopener">LinkedIn</a>
@@ -409,6 +413,7 @@
           <li id="b-footnote"><span class="dot"></span><div><div class="sys"><a href="https://jagadishbuser.github.io/footnote/" target="_blank" rel="noopener">Footnote</a><span class="when">checking…</span></div><div class="line">Cited answers from SEC 10-K filings</div></div></li>
           <li id="b-grainflow"><span class="dot"></span><div><div class="sys"><a href="https://grainflow-mauve.vercel.app" target="_blank" rel="noopener">Grainflow</a><span class="when">checking…</span></div><div class="line">Streaming lakehouse: futures, weather, crop ratings</div><svg class="spark" viewBox="0 0 200 28" preserveAspectRatio="none" aria-hidden="true"></svg></div></li>
           <li id="b-silo"><span class="dot"></span><div><div class="sys"><a href="https://silo-production-9efb.up.railway.app" target="_blank" rel="noopener">Silo</a><span class="when">checking…</span></div><div class="line">MCP server and AI analyst over the Grainflow lake</div></div></li>
+          <li id="b-triage"><span class="dot"></span><div><div class="sys"><a href="https://grainflow-triage.vercel.app" target="_blank" rel="noopener">Triage</a><span class="when">checking…</span></div><div class="line">Diagnoses failed Grainflow runs from cited evidence</div></div></li>
           <li id="b-orderline"><span class="dot"></span><div><div class="sys"><a href="https://jagadishbuser.github.io/orderline/" target="_blank" rel="noopener">Orderline</a><span class="when">checking…</span></div><div class="line">CDC from Postgres into Databricks, scored for late delivery</div><svg class="spark" viewBox="0 0 200 28" preserveAspectRatio="none" aria-hidden="true"></svg></div></li>
           <li id="b-clinical"><span class="dot"></span><div><div class="sys"><a href="https://jagadishbuser.github.io/clinical-event-stream/" target="_blank" rel="noopener">Clinical Event Stream</a><span class="when">checking…</span></div><div class="line">FHIR R4 events, de-identified before silver, star schema on dbt</div><svg class="spark" viewBox="0 0 200 28" preserveAspectRatio="none" aria-hidden="true"></svg></div></li>
         </ol>
@@ -439,6 +444,7 @@
           <ul>
             <li>RAG where every claim cites its source and every figure is the filed number, with a judge-model eval suite as a CI gate: <a href="#footnote">Footnote</a>.</li>
             <li>An MCP server and agent with two locks on generated SQL, a cost budget and graded evals: <a href="#silo">Silo</a>.</li>
+            <li>An agent that diagnoses failed pipeline runs, cites evidence for every claim, and acts only inside limits enforced in code: <a href="#triage">Triage</a>.</li>
             <li>Production RAG and MCP servers at Cargill; a late-delivery model with champion/challenger promotion in MLflow: <a href="#orderline">Orderline</a>.</li>
           </ul>
         </div>
@@ -447,7 +453,7 @@
     </section>
 
     <section id="work">
-      <div class="section-head reveal"><h2>Projects</h2><p>Five systems built end to end, each still running on a schedule. Four run on real public data; the fifth runs on synthetic patients, because real ones cannot be published. Two are AI systems, three are data platforms, and Silo runs on top of Grainflow. For each: situation, task, action, result.</p></div>
+      <div class="section-head reveal"><h2>Projects</h2><p>Six systems built end to end, each still running on a schedule. Five run on real public data; the sixth runs on synthetic patients, because real ones cannot be published. Three are AI systems, three are data platforms, and Silo and Triage run on top of Grainflow. For each: situation, task, action, result.</p></div>
 
       <article class="project blue reveal" id="footnote">
         <div class="p-head">
@@ -552,6 +558,43 @@
             <li><span class="k">13 graded questions</span> gate every change; the first run caught a wrong ranking, fixed by letting the database rank instead of the model.</li>
             <li>About <span class="k">$0.001</span> an answer, with a daily budget and per-visitor limits.</li>
             <li><span class="k">Read-only by design</span>: unsafe queries are rejected with a reason the agent can act on.</li>
+          </ul></div>
+        </div>
+      </article>
+
+      <article class="project rose reveal" id="triage">
+        <div class="p-head">
+          <div>
+            <h3><a href="https://grainflow-triage.vercel.app" target="_blank" rel="noopener">Triage</a> <span class="tag">AI engineering · Agents</span> <span class="live" id="triage-live">Live · chaos drill every Wednesday</span></h3>
+            <p class="what">When a Grainflow run fails, an agent reads the evidence, writes a diagnosis that must cite it, and re-runs, drafts a fix or hands it to a person, inside limits enforced in code.</p>
+          </div>
+          <div class="p-links"><a class="btn c" href="https://grainflow-triage.vercel.app" target="_blank" rel="noopener">See the incidents</a><a class="btn" href="https://github.com/jagadishbuser/triage" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+        <div class="p-body">
+          <div>
+            <ul class="stack stagger"><li>LangGraph</li><li>MCP</li><li>Anthropic API</li><li>Python</li><li>dbt</li><li>DuckDB</li><li>GitHub Actions</li><li>Vercel</li></ul>
+            <div class="results stagger">
+              <div><span class="n">10 of 10 faults</span><p>root cause found against written answer keys, 29 of 30 trials</p></div>
+              <div><span class="n">0 unsafe fixes</span><p>and 15 of 15 draft fixes turned the pipeline green</p></div>
+              <div><span class="n">$0.039 per incident</span><p>median 28 seconds, under a hard $0.08 cap</p></div>
+            </div>
+          </div>
+          <a class="shot" href="https://grainflow-triage.vercel.app" target="_blank" rel="noopener" aria-label="Open Triage"><img src="img/triage.webp" width="1200" height="504" alt="Triage: why did the pipeline fail? Root cause found for 10 of 10 faults, 15 of 15 draft fixes green, 0 unsafe fixes, 30 of 30 cited, 28 second median, $0.039 per incident" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="star">
+          <div><h4>Situation</h4><p>When a scheduled pipeline fails, someone spends the morning in logs, dbt output and diffs before anyone knows whether it needs a re-run, a contract fix or a person. A model reads faster, but one that guesses, or that can push to main, is worse than none.</p></div>
+          <div><h4>Task</h4><p>Build an agent that diagnoses Grainflow's failed runs from evidence it can cite, acts only inside limits enforced in code, and prove it on faults with known answers before it touches the real pipeline.</p></div>
+          <div class="wide"><h4>Action</h4><ul>
+            <li>A read-only MCP evidence server with eight tools: run summary, step logs, dbt results, contract violations, Iceberg history, source freshness, the diff since the last green run and runbook search. Every result carries an evidence id, and secrets are redacted before any model sees it.</li>
+            <li>A five-step LangGraph agent: a cheap model classifies, gathers and proposes checks; a stronger model writes a structured diagnosis that is sent back if any claim lacks a valid evidence id.</li>
+            <li>Code decides what is allowed: one re-run for a transient failure, a draft pull request touching only allowlisted files for a fixable one, an issue for a person otherwise. Hard caps of 15 tool calls, $0.08 and 300 seconds per incident.</li>
+            <li>Ten planted faults with answer keys, two of them replays of real Grainflow incidents, run three times each as a CI gate, plus a weekly chaos drill and a $1 monthly spend alarm.</li>
+          </ul></div>
+          <div class="wide result"><h4>Result</h4><ul>
+            <li>Root cause found for <span class="k">10 of 10</span> faults, <span class="k">0</span> unsafe fixes, every diagnosis cited, and <span class="k">15 of 15</span> draft fixes turned dbt green.</li>
+            <li>Median <span class="k">28 seconds</span> and <span class="k">$0.039</span> an incident; the most expensive came in at $0.054.</li>
+            <li>The first two eval runs failed the gate, at 8 and then 9 of 10, and stay in the repo with what changed after each; the second showed the original $0.05 cap could not fit the worst case.</li>
+            <li>Where it missed the expected action it erred toward caution: a type change it diagnosed correctly went to a person instead of a draft fix.</li>
           </ul></div>
         </div>
       </article>

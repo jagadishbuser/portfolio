@@ -11,6 +11,10 @@ const FEEDS = {
   silo: "https://silo-production-9efb.up.railway.app/api/health",
   clinical: "https://jagadishbuser.github.io/clinical-event-stream/data/summary.json",
   clinicalWeekly: "https://jagadishbuser.github.io/clinical-event-stream/data/weekly.json",
+  triage: [
+    "https://api.github.com/repos/jagadishbuser/triage/issues?labels=triage&state=all&per_page=100",
+    "https://api.github.com/repos/jagadishbuser/grainflow/issues?labels=triage&state=all&per_page=100",
+  ],
 };
 
 const $ = (id) => document.getElementById(id);
@@ -199,6 +203,43 @@ async function clinical() {
   } catch {}
 }
 
+// Triage files one GitHub issue per incident, each carrying its record in an HTML
+// comment. The chaos drill runs weekly, so it only counts as stale after 8 days.
+const ACTION = { draft_pr: "draft PR", rerun: "re-run", escalate: "sent to a person" };
+async function triage() {
+  try {
+    const lists = await Promise.all(FEEDS.triage.map(read));
+    const items = lists
+      .flat()
+      .map((i) => {
+        const m = /<!-- triage:record (\{.*?\}) -->/s.exec(i.body || "");
+        try {
+          return m ? { ...JSON.parse(m[1]), opened_at: i.created_at } : null;
+        } catch {
+          return null;
+        }
+      })
+      .filter(Boolean)
+      .sort((a, b) => b.opened_at.localeCompare(a.opened_at));
+    if (!items.length) {
+      show("triage", "watching, no incidents yet", null, null);
+      return;
+    }
+    const last = items[0];
+    const asOf = Date.now() - new Date(last.opened_at) > 8 * 864e5 ? last.opened_at : null;
+    const cat = String(last.category).replace("_", " ");
+    show(
+      "triage",
+      `last incident ${ago(last.opened_at)}`,
+      `${items.length} incident${items.length === 1 ? "" : "s"} · last: ${cat}, ${ACTION[last.action] || last.action}, $${Number(last.cost_usd).toFixed(3)}`,
+      `Live · ${items.length} incident${items.length === 1 ? "" : "s"} filed · last ${ago(last.opened_at)}`,
+      asOf
+    );
+  } catch {
+    down("triage");
+  }
+}
+
 $("board-clock").textContent = new Date().toLocaleString("en-US", {
   month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short",
 });
@@ -206,6 +247,7 @@ orderline();
 footnote();
 silo(grainflow());
 clinical();
+triage();
 
 // Light / dark. Follows the system until the visitor picks, then remembers.
 $("theme").addEventListener("click", () => {
